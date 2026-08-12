@@ -1,0 +1,17 @@
+# Licensed source material — never commit
+NAPS_images/
+images_normalized_fixed/
+organized_results/
+*.jpg
+*.jpeg
+*.png
+NAPS_selection_template.xlsx
+NAPS_Augmented_with_AI.xlsx
+
+# Build artefacts
+*.exe
+build/
+dist/
+__pycache__/
+*.pyc
+.venv/
