@@ -12,7 +12,7 @@ Output of `tools/classifier.py` for the full database.
 |---|---|
 | `image_id` | NAPS identifier |
 | `clip_category` | resulting state: one of the three target categories, `Uncertain`, or `BLOCKED_<reason>` |
-| `clip_confidence` | probability of the leading category, 0–100 |
+| `clip_confidence` | relative semantic score of the leading category (softmax over the six prompts, 0–100); not a calibrated probability |
 | `clip_margin` | percentage points between the leading and second categories |
 | `clip_second_category` | the second-ranked label |
 
