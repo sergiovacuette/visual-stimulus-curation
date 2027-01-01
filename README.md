@@ -73,4 +73,7 @@ database itself, which remains subject to its own terms.
 
 ## Citation
 
-To be added on acceptance.
+Silva, S., Cardoso, L., Cardoso, R., Alves, R., Moreira, P. H., Fraga, C., &
+Ivanov, S. (2027). *An Interdisciplinary Expert-in-the-Loop Framework for
+AI-Assisted Image Characterisation in Tourism Research*. Paper accepted for
+presentation at ENTER27, Madrid, 12–16 January 2027.
