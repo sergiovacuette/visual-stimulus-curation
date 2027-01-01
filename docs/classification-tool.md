@@ -48,7 +48,7 @@ relevant images.
 
 | Parameter | Value | Function |
 |---|---|---|
-| Confidence threshold | 75% | minimum probability for the leading category |
+| Confidence threshold | 75% | minimum relative semantic score for the leading category |
 | Margin threshold | 10 pp | minimum separation between the leading and second categories |
 | Blocking threshold | 80% | applied to the exclusion categories, evaluated first |
 
